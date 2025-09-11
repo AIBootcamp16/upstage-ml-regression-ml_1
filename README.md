@@ -188,7 +188,10 @@ lgb.LGBMRegressor(
 
 ### Leader Board
 
-- ![2025-09-11 13:36분 기준 리더보드](screenshot/Screenshot from 2025-09-11 13-35-53.png)
+- 최종 순위 2등
+   - 공식 점수 : 12352.0521
+   - 비공식 점수: 11515.6790
+- 착각했던점으로는 최종점수 계산시 가장 낮은 점수의 csv파일이 자동 선택인줄 알았으나, 그렇지 않았었다.
 
 ### Performance Summary
 
@@ -258,7 +261,6 @@ lgb.LGBMRegressor(
 - [Scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
 - [국토교통부 실거래가 공개시스템](http://rt.molit.go.kr/)
 - [서울 열린데이터 광장](https://data.seoul.go.kr/)
-- [부동산 가격 예측 관련 연구 논문들](https://www.researchgate.net/)
 
 ---
 **Last Updated**: 2025-09-11
